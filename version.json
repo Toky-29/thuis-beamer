@@ -1,6 +1,6 @@
 {
-    "apk":  "https://github.com/Toky-29/thuis-beamer/releases/download/v12/Thuis.apk",
-    "versionCode":  12,
-    "versionName":  "12.0",
-    "notes":  "Verbeterde update-check; stuurt beamer-apps naar de pc voor betere beamer-knoppen"
+    "apk":  "https://github.com/Toky-29/thuis-beamer/releases/download/v13/Thuis.apk",
+    "versionCode":  13,
+    "versionName":  "13.0",
+    "notes":  "Dubbele Beeld-knop weg; stuurt beamer-apps naar de pc voor betere beamer-knoppen"
 }
