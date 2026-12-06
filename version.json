@@ -1,6 +1,6 @@
 {
-    "apk":  "https://github.com/Toky-29/thuis-beamer/releases/download/v11/Thuis.apk",
-    "versionCode":  11,
-    "versionName":  "11.0",
-    "notes":  "Beamer-rij (projectie, trapezium, scherpstellen), Instellingen opent Magcubic-instellingen"
+    "apk":  "https://github.com/Toky-29/thuis-beamer/releases/download/v12/Thuis.apk",
+    "versionCode":  12,
+    "versionName":  "12.0",
+    "notes":  "Verbeterde update-check; stuurt beamer-apps naar de pc voor betere beamer-knoppen"
 }
