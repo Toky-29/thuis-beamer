@@ -1,6 +1,6 @@
 {
-    "apk":  "https://github.com/Toky-29/thuis-beamer/releases/download/v8/Thuis.apk",
-    "versionCode":  8,
-    "versionName":  "8.0",
-    "notes":  "Updates via internet, Instellingen-knop gerepareerd, opstarten in Thuis"
+    "apk":  "https://github.com/Toky-29/thuis-beamer/releases/download/v9/Thuis.apk",
+    "versionCode":  9,
+    "versionName":  "9.0",
+    "notes":  "Start direct in Thuis na opstarten, HDMI-knop, fabrieksmenu verborgen"
 }
