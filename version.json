@@ -1,6 +1,6 @@
 {
-    "apk":  "https://github.com/Toky-29/thuis-beamer/releases/download/v13/Thuis.apk",
-    "versionCode":  13,
-    "versionName":  "13.0",
-    "notes":  "Dubbele Beeld-knop weg; stuurt beamer-apps naar de pc voor betere beamer-knoppen"
+    "apk":  "https://github.com/Toky-29/thuis-beamer/releases/download/v14/Thuis.apk",
+    "versionCode":  14,
+    "versionName":  "14.0",
+    "notes":  "Beamer-lijst weg; nieuwe knop Projectie gaat direct naar Projectie in de beamer-instellingen"
 }
