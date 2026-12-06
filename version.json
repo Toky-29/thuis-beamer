@@ -1,6 +1,6 @@
 {
-    "apk":  "https://github.com/Toky-29/thuis-beamer/releases/download/v15/Thuis.apk",
-    "versionCode":  15,
-    "versionName":  "15.0",
-    "notes":  "Instellingen vooraan, Projectie weg, rijen schuiven mee, laadscherm, sneller Thuis na opstarten/stand-by"
+    "apk":  "https://github.com/Toky-29/thuis-beamer/releases/download/v16/Thuis.apk",
+    "versionCode":  16,
+    "versionName":  "16.0",
+    "notes":  "Nieuw laadscherm met beamer en confetti; kaarten komen met animatie binnen na het laden"
 }
