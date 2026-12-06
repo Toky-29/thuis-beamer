@@ -1,6 +1,6 @@
 {
-    "apk":  "https://github.com/Toky-29/thuis-beamer/releases/download/v17/Thuis.apk",
-    "versionCode":  17,
-    "versionName":  "17.0",
-    "notes":  "Nieuw filmisch intro, kaarten komen pas daarna met animatie binnen, veel sneller opstarten"
+    "apk":  "https://github.com/Toky-29/thuis-beamer/releases/download/v18/Thuis.apk",
+    "versionCode":  18,
+    "versionName":  "18.0",
+    "notes":  "Kaarten-animatie speelt nog maar een keer"
 }
